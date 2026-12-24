@@ -4,7 +4,7 @@ const PORTAL_CONFIG = {
         logo: "https://lh3.googleusercontent.com/d/1SsXLLbAhqBYulaHCaagUGlpL1ohl6eGc", // Replace with ISEA logo ID if needed
         color: "#004a99",
         nameSearchEnabled: true, // Apps Script supports action=searchNames.
-        apiUrl: "https://script.google.com/macros/s/AKfycbyFHnN4VLG7-nhtJhHBqN6-mFga0oG0uAuyy2LPYdkMzo-Hnd9GyTqFZpu9QyDzoOe5/exec" 
+        apiUrl: "https://script.google.com/macros/s/AKfycbwlQSUF8d4WMgX1VrY6TQK7Egd6Z2yxS9iOX-cZFbiT7wsG1TR3pBOs2qjQ07g_wdc/exec" 
     },
      "btc_nspa": {
         title: "BootCamp on Network Security Practices and Applications (NSPA 2026)",
